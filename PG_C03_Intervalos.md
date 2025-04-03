@@ -2,7 +2,7 @@ En este apartado se presentan un resumen de los intervalos propuestos por los es
 En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de medición con SourceMeter y este otro [vídeo](https://youtu.be/8Sxzlf5Z5ng) te enseña a calcular los valores umbrales de medidas utilizando el cuartil primero y tercero.
 
 ### Métricas de paquetes
-| Nombre apellidos |    NA    |   NCL    |   NM    |   TLLOC   |
+| Nombre apellidos |    NA    |   NCL    |   NM    |   TLOC   |
 |------------------|----------|----------|---------|-----------|
 |                  |          |          |         |           |
 |                  |          |          |         |           |
@@ -12,7 +12,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 ### Métricas de clases
 **Chidamber y Kemerer**
 
-| Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
+| Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLOC   |
 |------------------|---------|---------|---------|---------|---------|---------|----------|
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
@@ -23,7 +23,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 **Lorenz y Kidd** Tamaño por clases
 
-| Nombre apellidos |    NA     |    NM     |    NOS    |    TLLOC   |
+| Nombre apellidos |    NA     |    NM     |    NOS    |    TLOC   |
 |------------------|-----------|-----------|-----------|------------|
 |                  |           |           |           |            |
 |                  |           |           |           |            |
@@ -34,7 +34,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 ### Métricas de métodos
 
-| Nombre apellidos |   McCC   | TLLOC    |
+| Nombre apellidos |   McCC   | TLOC    |
 |------------------|----------|----------|
 |                  |          |          |
 |                  |          |          |
