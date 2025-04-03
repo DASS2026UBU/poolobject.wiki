@@ -2,14 +2,14 @@ En este apartado se recogen la temática de los componentes/aplicaciones softwar
 
 La tabla se tiene que rellenar con los datos concretos de los resultados de cada estudiante o grupo de estudiantes
 
-| Nombre apellidos     | Descripción del componente/aplicación                | TLLOC totales|
+| Nombre apellidos     | Descripción del componente/aplicación                | TLOC totales|
 |----------------------|------------------------------------------------------|--------------|
 | Estudiante1/Grupo1   | Componente/Repositorio 11                            |              |
 | Estudiante2/Grupo1   | Componente/Repositorio 12                            |              |
 | Estudiante3/Grupo1   | Componente/Repositorio 13                            |              |
 | Estudiante4/Grupo1   | Componente/Repositorio 14                            |              |
 |----------------------|------------------------------------------------------|--------------|
-|                      | Suma total de TLLOC                                  |              |
+|                      | Suma total de TLOC                                  |              |
 
 
 
