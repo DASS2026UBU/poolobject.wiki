@@ -7,16 +7,16 @@ Estas métricas analizan los atributos de los paquetes a nivel general.
 
 NA (Número de atributos): Todos los participantes presentan un intervalo de 0-0, lo que indica que no se han detectado atributos a nivel de paquete.
 
-NCL (Número de clases): Hay cierta variabilidad, con valores que van desde 1 hasta 18.5. Alejandro García destaca por tener un número máximo más alto (18.5), lo que sugiere una mayor modularización.
+NCL (Número de clases): Hay cierta variabilidad, con valores que van desde 1 hasta 18.5. Alejandro destaca por tener un número máximo más alto (18.5), lo que sugiere una mayor modularización.
 
-NM (Número de métodos): Intervalos amplios, especialmente en el caso de Andrés Puentes (7.75-81.25), lo que puede indicar una mayor complejidad o un sistema con más funcionalidad.
+NM (Número de métodos): Intervalos amplios, especialmente en el caso de Andrés (7.75-81.25), lo que puede indicar una mayor complejidad o un sistema con más funcionalidad.
 
-TLOC (Tamaño del paquete): Los valores varían bastante, desde 133344 hasta más de 2 millones, lo cual refleja grandes diferencias en el tamaño del código procesado. Mario Cea y Sofía Calavia tienen los paquetes más grandes.
+TLOC (Tamaño del paquete): Los valores varían bastante, desde 133344 hasta más de 2 millones, lo cual refleja grandes diferencias en el tamaño del código procesado. Mario y Sofía tienen los paquetes más grandes.
 
 🔹 Métricas de clases (Chidamber y Kemerer)
 Estas métricas ayudan a evaluar el diseño orientado a objetos.
 
-WMC (Complejidad): Intervalos bajos en general. Andrés Puentes muestra el mayor rango (2-15), lo cual puede reflejar una mayor variedad en la complejidad de sus clases.
+WMC (Complejidad): Intervalos bajos en general. Andrés muestra el mayor rango (2-15), lo cual puede reflejar una mayor variedad en la complejidad de sus clases.
 
 RFC, CBO: Valores bajos en todos los casos, indicando bajo acoplamiento y menor complejidad en la interacción entre clases.
 
@@ -24,30 +24,30 @@ LCOM5 (Falta de cohesión): Muy bajo (0-2), lo que sugiere buena cohesión inter
 
 DIT, NOC: Valores entre 0 y 2 como máximo, lo que refleja jerarquías de herencia poco profundas.
 
-TLOC (Tamaño): Mario Cea y Sofía Calavia trabajan con clases significativamente más grandes que los demás.
+TLOC (Tamaño): Mario y Sofía trabajan con clases significativamente más grandes que los demás.
 
 🔹 Tamaño por clases (Lorenz y Kidd)
 Se analiza el tamaño estructural de las clases.
 
 NA (Número de atributos): Todos tienen 0-0, lo que concuerda con lo observado en paquetes.
 
-NM (Número de métodos): Intervalos más amplios para Sofía Calavia (2-15), indicando que algunas clases pueden tener mayor funcionalidad.
+NM (Número de métodos): Intervalos más amplios para Sofía (2-15), indicando que algunas clases pueden tener mayor funcionalidad.
 
-NOS (Número de sentencias): Los valores varían de forma moderada. Andrés Puentes tiene el rango más alto (2-39), lo que puede indicar clases más densas o con mayor lógica.
+NOS (Número de sentencias): Los valores varían de forma moderada. Andrés tiene el rango más alto (2-39), lo que puede indicar clases más densas o con mayor lógica.
 
-TLOC: Mario Cea y Sofía Calavia repiten con los valores más altos, reflejando clases más extensas.
+TLOC: Mario y Sofía repiten con los valores más altos, reflejando clases más extensas.
 
 🔹 Métricas de métodos
 Estas métricas reflejan la complejidad de los métodos individuales.
 
 McCC (Complejidad ciclomática): Sorprendentemente todos tienen 0-0, lo cual puede indicar que los métodos analizados están extremadamente simplificados o que no se ha detectado bien esta métrica.
 
-TLOC: Mario Cea y Sofía Calavia tienen los métodos más grandes por líneas de código, lo que puede asociarse a mayor complejidad o funcionalidad por método.
+TLOC: Mario y Sofía tienen los métodos más grandes por líneas de código, lo que puede asociarse a mayor complejidad o funcionalidad por método.
 
 📌 Conclusiones generales
 Consistencia estructural: Los atributos a nivel de paquete y clase están en 0-0, lo que podría indicar una omisión generalizada en la definición de atributos o una limitación del análisis.
 
-Diferencias de escala: Mario Cea y Sofía Calavia tienden a trabajar con sistemas más grandes en cuanto a TLOC tanto en clases como métodos.
+Diferencias de escala: Mario y Sofía tienden a trabajar con sistemas más grandes en cuanto a TLOC tanto en clases como métodos.
 
 Diseño orientado a objetos bien estructurado: En general, las métricas muestran baja complejidad, buen acoplamiento y cohesión, y jerarquías de herencia sencillas.
 
@@ -94,7 +94,3 @@ Tiempo medio de resolución de bugs.
 Historial de revisiones por archivo/clase (podría correlacionar con complejidad o deuda técnica).
 
 Estas métricas ayudarían a correlacionar la calidad del producto con el comportamiento del equipo de desarrollo.
-
-
-
-Analizar los datos en común 
