@@ -4,7 +4,8 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos     | Descripción del componente/aplicación                | TLOC totales|
 |----------------------|------------------------------------------------------|--------------|
-| Sofía Calavia   | Bisq es una red descentralizada de intercambio de bitcoin. Bisq ofrece una experiencia de intercambio de bitcoin entre pares mediante un software que se ejecuta localmente en el ordenador del usuario.                             |              |
+| Sofía Calavia   | Bisq es una red descentralizada de intercambio de bitcoin. 
+Bisq ofrece una experiencia de intercambio de bitcoin entre pares mediante un software que se ejecuta localmente en el ordenador del usuario.                             |              |
 | Mario Cea   | Componente/Repositorio 12                            |              |
 | Alejandro García   | Componente/Repositorio 13                            |              |
 | Andrés Puentes   | Componente/Repositorio 14                            |              |
