@@ -4,8 +4,8 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos     | Descripción del componente/aplicación                | TLOC totales|
 |----------------------|------------------------------------------------------|--------------|
-| Sofía Calavia  Gómez |[Bisq](Bisq )ofrece una experiencia de intercambio de bitcoin entre pares mediante un software que se ejecuta localmente en el ordenador del usuario.                             |              |
-| Mario Cea Heredia  |XChange es una biblioteca que proporciona una API simple y consistente para interactuar con una amplia variedad de plataformas de intercambio de valores de Bitcoin.                             |              |
+| Sofía Calavia  Gómez |[Bisq](Bisq ) ofrece una experiencia de intercambio de bitcoin entre pares mediante un software que se ejecuta localmente en el ordenador del usuario.                             |              |
+| Mario Cea Heredia  | [XChange](https://github.com/knowm/XChange) es una biblioteca que proporciona una API simple y consistente para interactuar con una amplia variedad de plataformas de intercambio de valores de Bitcoin.                              |              |
 | Alejandro García García  | Componente/Repositorio 13                            |              |
 | Andrés Puentes González  | Componente/Repositorio 14                            |              |
 |----------------------|------------------------------------------------------|--------------|
