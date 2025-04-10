@@ -44,14 +44,15 @@ McCC (Complejidad ciclomática): Sorprendentemente todos tienen 0-0, lo cual pue
 
 TLOC: Mario y Sofía tienen los métodos más grandes por líneas de código, lo que puede asociarse a mayor complejidad o funcionalidad por método.
 
-📌 Conclusiones generales
-Consistencia estructural: Los atributos a nivel de paquete y clase están en 0-0, lo que podría indicar una omisión generalizada en la definición de atributos o una limitación del análisis.
+## 📌 Conclusiones generales
 
-Diferencias de escala: Mario y Sofía tienden a trabajar con sistemas más grandes en cuanto a TLOC tanto en clases como métodos.
+**Consistencia estructural:** Los atributos a nivel de paquete y clase están en 0-0, lo que podría indicar una omisión generalizada en la definición de atributos o una limitación del análisis.
 
-Diseño orientado a objetos bien estructurado: En general, las métricas muestran baja complejidad, buen acoplamiento y cohesión, y jerarquías de herencia sencillas.
+**Diferencias de escala:** Mario y Sofía tienden a trabajar con sistemas más grandes en cuanto a TLOC tanto en clases como métodos.
 
-Variabilidad entre estudiantes: Aunque hay coherencia en algunas métricas, también se nota variabilidad en otras (como NM, NOS y TLOC), lo cual refleja diferentes estilos de implementación o proyectos de distinta envergadura.
+**Diseño orientado a objetos bien estructurado:** En general, las métricas muestran baja complejidad, buen acoplamiento y cohesión, y jerarquías de herencia sencillas.
+
+**Variabilidad entre estudiantes:** Aunque hay coherencia en algunas métricas, también se nota variabilidad en otras (como NM, NOS y TLOC), lo cual refleja diferentes estilos de implementación o proyectos de distinta envergadura.
 
 
 ## Conclusión de general convergencia
