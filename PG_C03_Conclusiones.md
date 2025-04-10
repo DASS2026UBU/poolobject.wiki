@@ -13,7 +13,7 @@ NM (Número de métodos): Intervalos amplios, especialmente en el caso de André
 
 TLOC (Tamaño del paquete): Los valores varían bastante, desde 133344 hasta más de 2 millones, lo cual refleja grandes diferencias en el tamaño del código procesado. Mario y Sofía tienen los paquetes más grandes.
 
-##🔹 Métricas de clases (Chidamber y Kemerer)
+## 🔹 Métricas de clases (Chidamber y Kemerer)
 Estas métricas ayudan a evaluar el diseño orientado a objetos.
 
 WMC (Complejidad): Intervalos bajos en general. Andrés muestra el mayor rango (2-15), lo cual puede reflejar una mayor variedad en la complejidad de sus clases.
