@@ -3,7 +3,7 @@
 Analizar los valores de las medidas (umbrales y anómalos)  desglosando por autor/tipo de entidad y por tipo de característica de la entidad de código (tamaño complejidad, herencia...) 
 
 ## 🔹 Métricas de paquetes
-## Estas métricas analizan los atributos de los paquetes a nivel general.
+Estas métricas analizan los atributos de los paquetes a nivel general.
 
 NA (Número de atributos): Todos los participantes presentan un intervalo de 0-0, lo que indica que no se han detectado atributos a nivel de paquete.
 
@@ -13,7 +13,7 @@ NM (Número de métodos): Intervalos amplios, especialmente en el caso de André
 
 TLOC (Tamaño del paquete): Los valores varían bastante, desde 133344 hasta más de 2 millones, lo cual refleja grandes diferencias en el tamaño del código procesado. Mario y Sofía tienen los paquetes más grandes.
 
-🔹 Métricas de clases (Chidamber y Kemerer)
+##🔹 Métricas de clases (Chidamber y Kemerer)
 Estas métricas ayudan a evaluar el diseño orientado a objetos.
 
 WMC (Complejidad): Intervalos bajos en general. Andrés muestra el mayor rango (2-15), lo cual puede reflejar una mayor variedad en la complejidad de sus clases.
@@ -26,7 +26,7 @@ DIT, NOC: Valores entre 0 y 2 como máximo, lo que refleja jerarquías de herenc
 
 TLOC (Tamaño): Mario y Sofía trabajan con clases significativamente más grandes que los demás.
 
-🔹 Tamaño por clases (Lorenz y Kidd)
+## 🔹 Tamaño por clases (Lorenz y Kidd)
 Se analiza el tamaño estructural de las clases.
 
 NA (Número de atributos): Todos tienen 0-0, lo que concuerda con lo observado en paquetes.
@@ -37,7 +37,7 @@ NOS (Número de sentencias): Los valores varían de forma moderada. Andrés tien
 
 TLOC: Mario y Sofía repiten con los valores más altos, reflejando clases más extensas.
 
-🔹 Métricas de métodos
+## 🔹 Métricas de métodos
 Estas métricas reflejan la complejidad de los métodos individuales.
 
 McCC (Complejidad ciclomática): Sorprendentemente todos tienen 0-0, lo cual puede indicar que los métodos analizados están extremadamente simplificados o que no se ha detectado bien esta métrica.
