@@ -2,8 +2,8 @@
 
 Analizar los valores de las medidas (umbrales y anómalos)  desglosando por autor/tipo de entidad y por tipo de característica de la entidad de código (tamaño complejidad, herencia...) 
 
-🔹 Métricas de paquetes
-Estas métricas analizan los atributos de los paquetes a nivel general.
+## 🔹 Métricas de paquetes
+## Estas métricas analizan los atributos de los paquetes a nivel general.
 
 NA (Número de atributos): Todos los participantes presentan un intervalo de 0-0, lo que indica que no se han detectado atributos a nivel de paquete.
 
