@@ -7,7 +7,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |Sofía Calavia     | 0-0      |  2-9     |  7-25   | 1862358   |
 | Andres Puentes   | 0-0      |  1.75-11,75        |   7,75-81,25      |     365475      |
 | Alejandro Garcia | 0-0      |  6-18,5  | 25-89,5      |    133344       |
-|                  |          |          |         |           |
+|  Mario Cea       |  0-0     |  1-8        |     2-36    |    2133845       |
 
 ### Métricas de clases
 **Chidamber y Kemerer**
