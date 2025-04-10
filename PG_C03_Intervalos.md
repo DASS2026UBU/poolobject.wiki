@@ -5,7 +5,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos |    NA    |   NCL    |   NM    |   TLOC   |
 |------------------|----------|----------|---------|-----------|
 |Sofía Calavia     | 0-0      |  2-9     |  7-25   | 1862358   |
-|                  |          |          |         |           |
+| Andres Puentes   | 0-0      |  1.75-11,75        |   7,75-81,25      |     365475      |
 |                  |          |          |         |           |
 |                  |          |          |         |           |
 
@@ -15,7 +15,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLOC   |
 |------------------|---------|---------|---------|---------|---------|---------|----------|
 |Sofia Calavia     |  2-9    |  2-13   |  1-7    |  1-2    |  0-2    |   0-0   |  271931  |
-|                  |         |         |         |         |         |         |          |
+| Andres Puentes   |  2-15   |  3-20   |  1-8    |  1-2    |  0-1    |  0-0    |  73926   |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
 
@@ -26,7 +26,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos |    NA     |    NM     |    NOS    |    TLOC   |
 |------------------|-----------|-----------|-----------|------------|
 | Sofia Calavia    |  0-0      |  2-15     |  2-23     | 271931     |
-|                  |           |           |           |            |
+| Andres Puentes   |   0-0     |  2-12     |   2-39    |  73926     |
 |                  |           |           |           |            |
 |                  |           |           |           |            |
 
@@ -37,7 +37,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos |   McCC   | TLOC    |
 |------------------|----------|----------|
 | Sofía Calavia    |  0-0     | 210936   |
-|                  |          |          |
+|  Andrés Puentes  |  0-0     |  51778   |
 |                  |          |          |
 |                  |          |          |
 
