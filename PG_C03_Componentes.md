@@ -4,10 +4,10 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos     | Descripción del componente/aplicación                | TLOC totales|
 |----------------------|------------------------------------------------------|--------------|
-| Estudiante1/Grupo1   | Componente/Repositorio 11                            |              |
-| Estudiante2/Grupo1   | Componente/Repositorio 12                            |              |
-| Estudiante3/Grupo1   | Componente/Repositorio 13                            |              |
-| Estudiante4/Grupo1   | Componente/Repositorio 14                            |              |
+| Sofía Calavia   | Componente/Repositorio 11                            |              |
+| Mario Cea   | Componente/Repositorio 12                            |              |
+| Alejandro García   | Componente/Repositorio 13                            |              |
+| Andrés Puentes   | Componente/Repositorio 14                            |              |
 |----------------------|------------------------------------------------------|--------------|
 |                      | Suma total de TLOC                                  |              |
 
