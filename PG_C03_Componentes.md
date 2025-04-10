@@ -7,7 +7,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Sofía Calavia  Gómez |[Bisq](Bisq ) ofrece una experiencia de intercambio de bitcoin entre pares mediante un software que se ejecuta localmente en el ordenador del usuario.                             |              |
 | Mario Cea Heredia  | [XChange](https://github.com/knowm/XChange) es una biblioteca que proporciona una API simple y consistente para interactuar con una amplia variedad de plataformas de intercambio de valores de Bitcoin.                              |              |
 | Alejandro García García  | Componente/Repositorio 13                            |              |
-| Andrés Puentes González  | Componente/Repositorio 14                            |              |
+| Andrés Puentes González  | [bitcoinj](https://github.com/bitcoinj/bitcoinj)es una biblioteca Java de código abierto diseñada para interactuar con la red Bitcoin. Permite a los desarrolladores crear aplicaciones que gestionan transacciones de Bitcoin sin necesidad de una implementación completa de nodo.                            |              |
 |----------------------|------------------------------------------------------|--------------|
 |                      | Suma total de TLOC                                  |              |
 
