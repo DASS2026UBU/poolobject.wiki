@@ -1,7 +1,10 @@
 
-| Nombre medida 1      | 						  |
+| Nombre medida 1      | Cobertura de líneas      |
 |----------------------|--------------------------|
-| Propósito            |                          |
+| Propósito            |Evaluar el grado en que 
+                        el código fuente ha sido 
+                        ejecutado por la batería
+                        de pruebas.                          |
 | Método de aplicación |                          |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
