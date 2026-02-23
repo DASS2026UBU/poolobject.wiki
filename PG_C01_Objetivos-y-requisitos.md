@@ -3,7 +3,7 @@
 relacionados con conjuntos de pruebas de software e integración continua
 * Comprender, aplicar y analizar medidas relacionadas sobre entidades de proceso y recursos de
 prueba del software e integración continua 
-## Requisitos tecnológicos
+## Requisitos tecnológicos 
 * Stack tecnológico para el desarrollo de pruebas en Java con Eclipse IDE, maven, git
 * Stack tecnológico para el desarrollo de pruebas en Java con Visual Code IDE, maven, git
 * Integración continua del ciclo de desarrollo maven con github actions.
