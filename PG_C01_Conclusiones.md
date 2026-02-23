@@ -1,3 +1,7 @@
+# poolobject
+
+[![codecov](https://codecov.io/github/dandaluz4/poolobject/graph/badge.svg?token=1XXRVZCZ09)](https://codecov.io/github/dandaluz4/poolobject)
+
 ## ¿Se ha realizado trabajo en equipo?
 
 Se tiene que justificar con evidencias cuantitativas con referencias al  repositorio
