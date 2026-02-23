@@ -1,11 +1,13 @@
-|                            | Codacy | Codebeat | Code Climate | SonarQube |
-|----------------------------|--------|----------|--------------|-----------|
-| Nombre medida1	         |        | 	     |		        |	        | 
-| Nombre medida2	         |        | 	     |		        |	        | 
-| Nombre medida3	         |        | 	     |		        |	        | 
-| Nombre medida4	         |        | 	     |		        |	        | 
-| Nombre medida5	         |        | 	     |		        |	        | 
-| Nombre medida6	         |        | 	     |		        |	        | 
-| Nombre medida7	         |        | 	     |		        |	        | 
+## Análisis de herramientas
 
-** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
+En el presente proyecto no se han utilizado herramientas de análisis estático de código como Codacy, Codebeat, Code Climate o SonarQube.
+
+El control de calidad se ha realizado mediante:
+
+- GitHub Actions (integración continua automática).
+- Maven (ejecución de pruebas).
+- Codecov (medición de cobertura).
+
+La pestaña Actions muestra 10 ejecuciones de workflow asociadas a integraciones progresivas del código, lo que evidencia un proceso de validación continua.
+
+Por tanto, no es posible realizar una comparación cuantitativa entre herramientas de análisis estático, ya que no han sido empleadas en esta práctica.
