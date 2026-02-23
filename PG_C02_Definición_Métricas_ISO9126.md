@@ -11,15 +11,15 @@
 
 
 
-| Nombre medida 2      | 						  |
+| Nombre medida 2      | Número total de commits						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Medir el esfuerzo invertido en el desarrollo del proyecto.                         |
+| Método de aplicación | Revisión del historial de commits del repositorio.                         |
+| Medición fórmula     | Conteo total de commits registrados.                         |
+| Interpretación       | Un número elevado refleja proceso iterativo y desarrollo incremental.                         |
+| Tipo escala          | Escala de razón                         |
+| Tipo medida          | Cuantitativa discreta                         |
+| Fuente de medición   | Historial GitHub – https://github.com/dandaluz4/poolobject/commits                         |
 
 
 | Nombre medida 3      | 						  |
