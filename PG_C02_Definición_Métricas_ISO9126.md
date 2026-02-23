@@ -22,55 +22,55 @@
 | Fuente de medición   | Historial GitHub – https://github.com/dandaluz4/poolobject/commits                         |
 
 
-| Nombre medida 3      | 						  |
+| Nombre medida 3      | Número de ejecuciones de GitHub Actions						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Evaluar la frecuencia de validación automática del código.                         |
+| Método de aplicación |Revisión de la pestaña Actions del repositorio.                          |
+| Medición fórmula     |Conteo de workflows ejecutados.                         |
+| Interpretación       |Un mayor número indica control continuo del proceso.                          |
+| Tipo escala          |Escala de razón                          |
+| Tipo medida          |Cuantitativa discreta                          |
+| Fuente de medición   |GitHub Actions – https://github.com/dandaluz4/poolobject/actions                          |
 
 
-| Nombre medida 4      | 						  |
+| Nombre medida 4      |Número de builds fallidas 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Medir defectos detectados durante el proceso de integración continua.                          |
+| Método de aplicación |Análisis del historial de ejecuciones fallidas en GitHub Actions.                          |
+| Medición fórmula     |Conteo de ejecuciones con estado “failed”.                          |
+| Interpretación       |Un número reducido indica estabilidad del proceso.                          |
+| Tipo escala          |Escala de razón                         |
+| Tipo medida          |Cuantitativa discreta                          |
+| Fuente de medición   |GitHub Actions                          |
 
 
-| Nombre medida 5      | 						  |
+| Nombre medida 5      |Número total de pruebas unitarias 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Evaluar la amplitud del conjunto de pruebas implementado.                          |
+| Método de aplicación |Revisión del fichero ReusablePoolTest.java.                          |
+| Medición fórmula     |Conteo total de métodos anotados con @Test.                          |
+| Interpretación       |Un mayor número de pruebas aumenta la probabilidad de detectar defectos.                          |
+| Tipo escala          |Escala de razón                          |
+| Tipo medida          |Cuantitativa discreta                          |
+| Fuente de medición   |Código fuente del repositorio                          |
 
 
-| Nombre medida 6      | 						  |
+| Nombre medida 6      |Tasa de éxito de integración continua						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Medir la estabilidad del proceso de integración.                          |
+| Método de aplicación |Comparar ejecuciones exitosas frente a totales.                          |
+| Medición fórmula     |Tasa éxito (%) = (Builds exitosas / Builds totales) × 100                          |
+| Interpretación       |Valores cercanos a 100% indican proceso estable.                          |
+| Tipo escala          |Escala de razón                          |
+| Tipo medida          |Cuantitativa continua                          |
+| Fuente de medición   |GitHub Actions                          |
 
-| Nombre medida 7     | 						  |
+| Nombre medida 7     | Número de colaboradores activos						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Medir el grado de participación en el trabajo en equipo.                          |
+| Método de aplicación |Revisión de la sección Contributors.                          |
+| Medición fórmula     |Conteo total de usuarios con commits.                          |
+| Interpretación       |Un mayor número indica mayor colaboración.                          |
+| Tipo escala          |Escala de razón                          |
+| Tipo medida          |Cuantitativa discreta                          |
+| Fuente de medición   |GitHub Insights – Contributors                          |
