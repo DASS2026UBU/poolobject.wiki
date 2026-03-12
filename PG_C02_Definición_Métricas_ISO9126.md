@@ -65,12 +65,12 @@
 | Tipo medida          |Cuantitativa continua                          |
 | Fuente de medición   |GitHub Actions                          |
 
-| Nombre medida 7     | Número de colaboradores activos						  |
+| Nombre medida 1     | Número de colaboradores activos						  |
 |----------------------|--------------------------|
-| Propósito            |Medir el grado de participación en el trabajo en equipo.                          |
-| Método de aplicación |Revisión de la sección Contributors.                          |
-| Medición fórmula     |Conteo total de usuarios con commits.                          |
-| Interpretación       |Un mayor número indica mayor colaboración.                          |
-| Tipo escala          |Escala de razón                          |
-| Tipo medida          |Cuantitativa discreta                          |
-| Fuente de medición   |GitHub Insights – Contributors                          |
+| Propósito            |                          |
+| Método de aplicación |                          |
+| Medición fórmula     |                          |
+| Interpretación       |                          |
+| Tipo escala          |                          |
+| Tipo medida          |                          |
+| Fuente de medición   |                          |
