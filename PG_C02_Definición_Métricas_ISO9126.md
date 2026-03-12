@@ -1,13 +1,78 @@
-| Características a Evaluar    | SonarQube	          | Codecov                  | Codacy                   |
-|------------------------------|--------------------------|--------------------------|--------------------------|
-| Lenguajes de Programación    |                          |                          |                          |
-| Integración con repositorios |                          |                          |                          |
-| Arquitectura/Despliegue      |                          |                          |                          |
-| Métricas que calcula         |                          |                          |                          |
-| Características que evalúa   |                          |                          |                          |
-| Configuración de reglas      |                          |                          |                          |
-| Exportación de resultados    |                          |                          |                          |
-| Indicadores gráficos         |                          |                          |                          |
-| Analiza la deuda técnica     |                          |                          |                          |
-| Gestiona Falsos Positivos    |                          |                          |                          |
-| Tipo de Licencia             |                          |                          |                          |
+| Nombre medida 1      | Lenguajes de Programación      |
+|----------------------|--------------------------|
+| Propósito            ||               |
+| Método de aplicación |Ejecutar el workflow de pruebas con Maven y analizar el reporte generado por Codecov.                          |
+| Medición fórmula     |Cobertura (%) = (Líneas cubiertas / Líneas totales) × 100                          |
+| Interpretación       |Valores cercanos a 100% indican alta calidad estructural del conjunto de pruebas.                          |
+| Tipo escala          |Escala de razón (0–100%)                          |
+| Tipo medida          |Cuantitativa continua                          |
+| Fuente de medición   |Codecov – https://codecov.io/gh/dandaluz4/poolobject                          |
+
+
+
+| Nombre medida 2      | Integración con repositorios						  |
+|----------------------|--------------------------|
+| Propósito            | Medir el esfuerzo invertido en el desarrollo del proyecto.                         |
+| Método de aplicación | Revisión del historial de commits del repositorio.                         |
+| Medición fórmula     | Conteo total de commits registrados.                         |
+| Interpretación       | Un número elevado refleja proceso iterativo y desarrollo incremental.                         |
+| Tipo escala          | Escala de razón                         |
+| Tipo medida          | Cuantitativa discreta                         |
+| Fuente de medición   | Historial GitHub – https://github.com/dandaluz4/poolobject/commits                         |
+
+
+| Nombre medida 3      | Arquitectura/Despliegue					  |
+|----------------------|--------------------------|
+| Propósito            |Evaluar la frecuencia de validación automática del código.                         |
+| Método de aplicación |Revisión de la pestaña Actions del repositorio.                          |
+| Medición fórmula     |Conteo de workflows ejecutados.                         |
+| Interpretación       |Un mayor número indica control continuo del proceso.                          |
+| Tipo escala          |Escala de razón                          |
+| Tipo medida          |Cuantitativa discreta                          |
+| Fuente de medición   |GitHub Actions – https://github.com/dandaluz4/poolobject/actions                          |
+
+
+| Nombre medida 4      |Métricas que calcula					  |
+|----------------------|--------------------------|
+| Propósito            |Medir defectos detectados durante el proceso de integración continua.                          |
+| Método de aplicación |Análisis del historial de ejecuciones fallidas en GitHub Actions.                          |
+| Medición fórmula     |Conteo de ejecuciones con estado “failed”.                          |
+| Interpretación       |Un número reducido indica estabilidad del proceso.                          |
+| Tipo escala          |Escala de razón                         |
+| Tipo medida          |Cuantitativa discreta                          |
+| Fuente de medición   |GitHub Actions                          |
+
+
+| Nombre medida 5      |Caracteristicas que evalua						  |
+|----------------------|--------------------------|
+| Propósito            |Evaluar la amplitud del conjunto de pruebas implementado.                          |
+| Método de aplicación |Revisión del fichero ReusablePoolTest.java.                          |
+| Medición fórmula     |Conteo total de métodos anotados con @Test.                          |
+| Interpretación       |Un mayor número de pruebas aumenta la probabilidad de detectar defectos.                          |
+| Tipo escala          |Escala de razón                          |
+| Tipo medida          |Cuantitativa discreta                          |
+| Fuente de medición   |Código fuente del repositorio                          |
+
+
+| Nombre medida 6      |Configuración de reglas					  |
+|----------------------|--------------------------|
+| Propósito            |Medir la estabilidad del proceso de integración.                          |
+| Método de aplicación |Comparar ejecuciones exitosas frente a totales.                          |
+| Medición fórmula     |Tasa éxito (%) = (Builds exitosas / Builds totales) × 100                          |
+| Interpretación       |Valores cercanos a 100% indican proceso estable.                          |
+| Tipo escala          |Escala de razón                          |
+| Tipo medida          |Cuantitativa continua                          |
+| Fuente de medición   |GitHub Actions                          |
+
+
+| Nombre medida 7      |Exportación de resultados				  |
+|----------------------|--------------------------|
+
+| Nombre medida 8      |Indicadores gráficos				  |
+|----------------------|--------------------------|
+| Nombre medida 9      |Analiza la deuda técnica					  |
+|----------------------|--------------------------|
+| Nombre medida 10     |Gestiona Falsos Positivos					  |
+|----------------------|--------------------------|
+| Nombre medida 11     |Tipo de Licencia				  |
+|----------------------|--------------------------|
