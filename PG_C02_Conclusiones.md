@@ -16,4 +16,13 @@ Por último, la flexibilidad de su arquitectura y su excelente representación g
 
 
 ## Conclusión de general 
+Tanto Codacy como SonarQube son referentes indiscutibles en el ecosistema del análisis estático de código (SAST), pero parten de filosofías de diseño distintas. Codacy brilla como una herramienta ágil y agregadora.
+Sin embargo, tras la evaluación comparativa, hemos decidido seleccionar SonarQube como la herramienta principal para la auditoría de este proyecto por los siguientes motivos clave:
 
+- **Profundidad en la Deuda Técnica:** Mientras que Codacy se centra mucho en el estilo y el 'linting', SonarQube destaca por su capacidad de traducir los Code Smells en tiempo estimado de remediación. Esta cuantificación permite a los gestores del proyecto tomar decisiones objetivas sobre cuándo refactorizar.
+
+- **Rigor de los Quality Gates:** El sistema de 'Puertas de Calidad' de SonarQube es el estándar de la industria. Permite bloquear de forma estricta y nativa cualquier despliegue si el código nuevo no cumple con umbrales críticos
+
+- **Foco en la Seguridad Integral:** La separación visual y estructural que hace SonarQube entre Bugs y Vulnerabilidades ofrece una visión mucho más madura para un entorno corporativo que el enfoque generalista de 'Issues' de Codacy.
+
+En definitiva, aunque Codacy es una herramienta excepcional para estandarizar convenciones de escritura en equipos dinámicos, SonarQube proporciona una auditoría arquitectónica y de seguridad mucho más profunda, alineándose perfectamente con los objetivos de calidad, medición y rigor técnico exigidos en el desarrollo de software avanzado."
