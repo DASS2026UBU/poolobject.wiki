@@ -8,7 +8,9 @@ Por último, la flexibilidad de su arquitectura y su excelente representación g
 
 
 ## Conclusiones Codacy
+Codacy es una herramienta útil para analizar la calidad del código de manera automática. Puede detectar errores, duplicaciones y problemas de estilo. También evalúa métricas como problemas y cobertura. Lo que la hace destacar es que soporta muchos lenguajes de programación y se integra fácilmente con plataformas como GitHub, GitLab o Bitbucket. Esto significa que se puede incorporar sin dificultad en el flujo de trabajo. Además, ofrece paneles de control claros y opciones para personalizar y gestionar reglas, lo que facilita el trabajo en equipo y se adapta a diferentes estándares de desarrollo.
 
+Sin embargo, Codacy tiene limitaciones en algunas métricas avanzadas. Por ejemplo, no es tan efectiva en la seguridad, la fiabilidad o el análisis de la deuda técnica como otras herramientas como SonarQube. A veces, también requiere configuraciones adicionales para el coverage. Por eso, aunque es una buena solución para mejorar la calidad del software y la productividad, en algunos casos es recomendable usar otras herramientas junto con Codacy para obtener un análisis más completo de la calidad del código.
 
 
 
