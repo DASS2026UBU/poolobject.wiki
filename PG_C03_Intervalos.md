@@ -4,7 +4,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 ### Métricas de paquetes
 | Nombre apellidos |    NA    |   NCL    |   NM    |   TLOC   |
 |------------------|----------|----------|---------|-----------|
-|                  |          |          |         |           |
+|Diego Andaluz Arnanz|0-0     |2-12      |3-53     |357569     |
 |                  |          |          |         |           |
 |                  |          |          |         |           |
 |                  |          |          |         |           |
@@ -14,7 +14,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLOC   |
 |------------------|---------|---------|---------|---------|---------|---------|----------|
-|                  |         |         |         |         |         |         |          |
+|Diego Andaluz Arnanz|1-6    |2-8      |1-4      |1-2      |0-1      |0-0         |66725     |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
@@ -25,7 +25,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |    NA     |    NM     |    NOS    |    TLOC   |
 |------------------|-----------|-----------|-----------|------------|
-|                  |           |           |           |            |
+|Diego Andaluz Arnanz|0-0      |2-9        |2-12       |66725       |
 |                  |           |           |           |            |
 |                  |           |           |           |            |
 |                  |           |           |           |            |
@@ -36,7 +36,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   McCC   | TLOC    |
 |------------------|----------|----------|
-|                  |          |          |
+|Diego Andaluz Arnanz|1-1     |44106     |
 |                  |          |          |
 |                  |          |          |
 |                  |          |          |
