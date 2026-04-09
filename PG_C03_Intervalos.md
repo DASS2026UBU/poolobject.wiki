@@ -2,45 +2,35 @@ En este apartado se presentan un resumen de los intervalos propuestos por los es
 En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de medición con SourceMeter y este otro [vídeo](https://youtu.be/8Sxzlf5Z5ng) te enseña a calcular los valores umbrales de medidas utilizando el cuartil primero y tercero.
 
 ### Métricas de paquetes
-| Nombre apellidos |    NA    |   NCL    |   NM    |   TLOC   |
-|------------------|----------|----------|---------|-----------|
-|Diego Andaluz Arnanz|0-0     |2-12      |3-53     |357569     |
-|                  |          |          |         |           |
-|                  |          |          |         |           |
-|                  |          |          |         |           |
+| Nombre apellidos          |    NA    |   NCL    |   NM    |   TLOC    |
+|---------------------------|----------|----------|---------|-----------|
+|Diego Andaluz Arnanz       |0-0       |2-12      |3-53     |357569     |
+|Rodrigo Rodriguez Fernandez| 0-0      | 1-11     | 2-54    | 509758    |
 
 ### Métricas de clases
 **Chidamber y Kemerer**
 
-| Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLOC   |
-|------------------|---------|---------|---------|---------|---------|---------|----------|
-|Diego Andaluz Arnanz|1-6    |2-8      |1-4      |1-2      |0-1      |0-0         |66725     |
-|                  |         |         |         |         |         |         |          |
-|                  |         |         |         |         |         |         |          |
-|                  |         |         |         |         |         |         |          |
+| Nombre apellidos           |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLOC    |
+|----------------------------|---------|---------|---------|---------|---------|---------|----------|
+|Diego Andaluz Arnanz        |1-6      |2-8      |1-4      |1-2      |0-1      |0-0      |66725     |
+|Rodrigo Rodriguez Fernandez | 1-8     | 1-7     | 1-3     | 0-1     | 0-1     | 0-0     | 91837    |
 
         
-
 **Lorenz y Kidd** Tamaño por clases
 
-| Nombre apellidos |    NA     |    NM     |    NOS    |    TLOC   |
-|------------------|-----------|-----------|-----------|------------|
-|Diego Andaluz Arnanz|0-0      |2-9        |2-12       |66725       |
-|                  |           |           |           |            |
-|                  |           |           |           |            |
-|                  |           |           |           |            |
+| Nombre apellidos          |    NA     |    NM     |    NOS    |    TLOC    |
+|---------------------------|-----------|-----------|-----------|------------|
+|Diego Andaluz Arnanz       |0-0        |2-9        |2-12       |66725       |
+|Rodrigo Rodriguez Fernandez| 0-0       | 1-6       | 1,5-18    |91837       |
 
 
 
 ### Métricas de métodos
 
-| Nombre apellidos |   McCC   | TLOC    |
-|------------------|----------|----------|
-|Diego Andaluz Arnanz|1-1     |44106     |
-|                  |          |          |
-|                  |          |          |
-|                  |          |          |
-
+| Nombre apellidos          |   McCC   | TLOC     |
+|---------------------------|----------|----------|
+|Diego Andaluz Arnanz       |1-1       |44106     |
+|Rodrigo Rodriguez Fernandez| 1-2      |63078     |
 
 
 
