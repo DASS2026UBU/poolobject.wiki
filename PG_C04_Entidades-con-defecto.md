@@ -73,14 +73,13 @@ C6: Otras consultas aplicadas para la detección.
 
 *Defectos entre clases - Datos*
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|     C1     |     C2    |                             C3                                |    C4    |           C5           |         C6         |
+|------------|-----------|---------------------------------------------------------------|----------|------------------------|--------------------|
+| Data Class |   Clase   |  org.freeplane.features.link.ConnectorExistsCondition  	 |   1-34   | WMC=6, LCOM5=3, NOA=5  | SourceMeter: WMC muy bajo (igual al nº de métodos) y alto número de atributos. |
+| Data Class |   Clase   |  org.freeplane.core.resources.components.QuantityProperty     |   1-84   | WMC=11, LCOM5=1, NOA=4 | SourceMeter: WMC muy bajo (igual al nº de métodos) y alto número de atributos.                   |
+| Data Class |   Clase   |  org.freeplane.features.link.HyperLinkExistsCondition         |   1-35   | WMC=6, LCOM5=3, NOA=4  | SourceMeter: WMC muy bajo (igual al nº de métodos) y alto número de atributos. |
+| Data Class |   Clase   |  org.freeplane.core.resources.components.NumberSliderProperty |   1-51   | WMC=8, LCOM5=1, NOA=4  | SourceMeter: WMC muy bajo (igual al nº de métodos) y alto número de atributos. |
+| Data Class |   Clase   |  org.freeplane.core.resources.components.StringProperty       |   1-37   | WMC=6, LCOM5=1, NOA=4  | SourceMeter: WMC muy bajo (igual al nº de métodos) y alto número de atributos. |
 
 
 *Defectos entre clases – Herencia*
