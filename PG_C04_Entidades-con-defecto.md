@@ -84,14 +84,13 @@ C6: Otras consultas aplicadas para la detección.
 
 *Defectos entre clases – Herencia*
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|     C1     |     C2    |                             C3                              |    C4   |           C5          |                       C6                        |
+|------------|-----------|-------------------------------------------------------------|---------|-----------------------|-------------------------------------------------|
+| Lazy Class |   Clase   |  org.freeplane.features.map.FirstGroupNodeFlag  	       |   1-4   | NLOC=4, WMC=1, NOA=1  | SourceMeter: NLOC inferior a 10 y WMC muy bajo. |
+| Lazy Class |   Clase   |  org.freeplane.features.map.SummaryNodeFlag                 |   1-4   | NLOC=4, WMC=1, NOA=1  | SourceMeter: NLOC inferior a 10 y WMC muy bajo. |
+| Lazy Class |   Clase   |  org.freeplane.view.swing.map.DrawableNothing               |   1-4   | NLOC=4, WMC=1, NOA=1  | SourceMeter: NLOC inferior a 10 y WMC muy bajo. |
+| Lazy Class |   Clase   |  org.freeplane.features.link.ConnectorArrowsRenderedContent |   1-6   | NLOC=6, WMC=1, NOA=1  | SourceMeter: NLOC inferior a 10 y WMC muy bajo. |
+| Lazy Class |   Clase   |  org.freeplane.features.link.ConnectorShapeRenderedContent  |   1-6   | NLOC=6, WMC=1, NOA=1  | SourceMeter: NLOC inferior a 10 y WMC muy bajo. |
 
 
 *Defectos entre clases – Responsabilidad*
