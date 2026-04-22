@@ -1,92 +1,45 @@
 # PG_C04 – Componentes del sistema
 
-## 1. Descripción general
+## 1. Descripción arquitectónica general
 
-El sistema implementa el patrón de diseño creacional **Pool Object**, cuyo objetivo es gestionar un conjunto de objetos reutilizables mediante un mecanismo controlado de adquisición y liberación.
+Para el análisis de calidad de esta práctica, se ha evaluado el código fuente de Freeplane, una aplicación de escritorio desarrollada en Java orientada a la gestión del conocimiento mediante mapas mentales.
 
-El proyecto ha sido desarrollado bajo integración continua utilizando GitHub Actions y validado mediante pruebas unitarias con cobertura del 100%.
-
----
-
-## 2. Identificación de componentes
-
-### 2.1 ReusablePool
-
-**Responsabilidad:**
-Gestionar la adquisición y liberación de objetos reutilizables.
-
-**Funcionalidad principal:**
-- Control del estado de los objetos disponibles.
-- Gestión del ciclo de vida de los recursos.
-
-**Relación con el patrón:**
-Es el componente central del patrón Pool Object.
-
-**Aspectos de mantenibilidad:**
-- Cobertura del 100%.
-- Validación automática tras cada commit.
-- Bajo número de defectos detectados en CI.
+A nivel macro-arquitectónico, Freeplane presenta un diseño híbrido: un núcleo monolítico fuertemente acoplado basado en el patrón Modelo-Vista-Controlador, rodeado por un subsistema de extensibilidad que intenta descentralizar las nuevas funcionalidades. Esta evolución histórica ha generado una arquitectura funcionalmente muy rica, pero con notables focos de deuda técnica en sus componentes centrales.
 
 ---
 
-### 2.2 Pool (clase base)
+## 2. Identificación de Subsistemas y Componentes Críticos
 
-**Responsabilidad:**
-Definir la estructura general del pool de objetos.
+El análisis estático ha revelado que la complejidad de la aplicación recae en los siguientes componentes fundamentales:
 
-**Funcionalidad principal:**
-- Inicialización de recursos.
-- Gestión interna de instancias.
+#### 2.1 El Núcleo del Modelo de Datos (Dominio)
 
-**Aspectos relevantes:**
-- Diseño simple.
-- Separación clara de responsabilidades.
+org.freeplane.features.map define la estructura de datos jerárquica (árboles n-arios) que compone el mapa mental. Gestiona el estado de los datos puros sin importar su representación visual. Es el subsistema más crítico. Su entidad principal, NodeModel, actúa como el contenedor universal de las propiedades de un nodo. Con el paso de los años, ha absorbido tantas responsabilidades que se ha convertido en una clara Large Class (God Class), dificultando la mantenibilidad del modelo de negocio.
 
----
+#### 2.2 El Motor de Renderizado (Vista Swing)
 
-### 2.3 ReusablePoolTest
+org.freeplane.view.swing.map traduce el árbol lógico del modelo a componentes visuales interactivos en la pantalla del usuario, gestionando coordenadas, zooms, y eventos de ratón. Debido a las limitaciones de la librería gráfica de Java (Swing), este componente sufre de un alto nivel de acoplamiento. Entidades como MapView concentran miles de líneas de código mezclando lógica de dibujado con gestión de eventos, siendo el ejemplo perfecto del defecto Divergent Change y constituyendo un Large Package.
 
-**Responsabilidad:**
-Validar el comportamiento funcional del sistema.
+#### 2.3 Sistema de Gestión de Modos (Controlador Central)
 
-**Características:**
-- Pruebas unitarias completas.
-- Cobertura del 100% validada mediante Codecov.
-- Integración automática en GitHub Actions.
+org.freeplane.features.mode Freeplane funciona por "Modos" (Modo Mapa, Modo Archivo). Este controlador intercepta las acciones del usuario y dicta cómo debe reaccionar el Modelo y actualizarse la Vista en función del modo actual. Las clases de control (como Controller) actúan como orquestadores absolutos. Esta centralización excesiva provoca que estas clases presenten métricas altísimas de Complejidad Ciclomática y el defecto de tener Demasiados Métodos (Too Many Methods).
 
----
+##### 2.4 Infraestructura de Soporte y Parches (Utilidades)
 
-## 3. Identificación de defectos detectados
+org.freeplane.core.util provee herramientas transversales que no pertenecen al dominio de los mapas mentales (acceso a disco, renderizado HTML, matemáticas). Permite evidenciar el paso del tiempo en el proyecto. Clases como HtmlUtils o FileUtils contienen decenas de métodos estáticos inconexos. Representan el defecto Incomplete Library Class, ya que nacieron para parchear funciones que las versiones antiguas de Java no traen de serie.
 
-A partir de la pestaña Actions se observa:
+#### 2.5. Subsistema de Extensibilidad (Plugins)
 
-- 10 ejecuciones de workflow.
-- 1 ejecución inicial fallida durante la creación del archivo de configuración.
-- Resto de ejecuciones exitosas.
-
-Esto indica que los defectos detectados fueron de configuración inicial y fueron corregidos rápidamente en commits posteriores.
+freeplane_plugin_script, freeplane_plugin_latex aislan características avanzadas (como la ejecución de scripts en Groovy o el renderizado de fórmulas matemáticas) fuera del núcleo monolítico. Representa la parte "sana" de la arquitectura. Al usar módulos separados, mitiga en parte el riesgo de que el núcleo siga creciendo descontroladamente.
 
 ---
 
-## 4. Evaluación de mantenibilidad
+## 3. Evaluación de Mantenibilidad (ISO 9126)
 
-La mantenibilidad del sistema se evalúa mediante:
+Con base en los componentes analizados, la facilidad de mantenimiento del sistema presenta claros contrastes:
 
-- Número total de commits: 78.
-- Integración continua automática.
-- Tasa de éxito de integración cercana al 100%.
-- Cobertura completa del código.
+    · Analizabilidad: Compleja en el núcleo. La alta concentración de responsabilidades en el controlador y el motor de dibujado hace que entender el flujo de ejecución requiera un alto esfuerzo cognitivo.
 
-Según estos indicadores, el sistema presenta un nivel adecuado de mantenibilidad dentro del alcance de la práctica.
+    · Cambiabilidad: Comprometida por el alto acoplamiento estructural. La modificación de una característica base del mapa mental suele requerir cascadas de cambios (Divergent Change) a través de NodeModel y NodeView.
 
----
-
-## 5. Relación con ISO 9126
-
-Los componentes analizados contribuyen principalmente a los siguientes atributos de calidad:
-
-- **Mantenibilidad:** Validación continua y cobertura completa.
-- **Fiabilidad:** Pruebas automatizadas en cada integración.
-- **Funcionalidad:** Correcta implementación del patrón Pool Object.
-
-La ausencia de herramientas de análisis estático limita la evaluación de atributos como seguridad o complejidad estructural avanzada.
+    · Estabilidad: Pese a sus defectos de código estructurales (Code Smells), la aplicación goza de alta estabilidad en ejecución, respaldada por su madurez funcional y la encapsulación lograda en su capa de plugins periféricos.
