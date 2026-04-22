@@ -26,7 +26,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|Large Class|clase|org.freeplane.core.ui.components.UITools|102|WMC=153, ATFD=205, TCC=0.455%|PMD|
+|Large Class|clase|[org.freeplane.core.ui.components.UITools](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/core/ui/components/UITools.java)|102|WMC=153, ATFD=205, TCC=0.455%|PMD|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -37,7 +37,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|ConstructorCallsOverridableMethod|clase|org.freeplane.core.ui.components.calendar.JDayChooser|71–240|ConstructorCallsOverridableMethod|PMD|
+|ConstructorCallsOverridableMethod|clase|[org.freeplane.core.ui.components.calendar.JDayChooser](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/core/ui/components/calendar/JDayChooser.java)|71–240|ConstructorCallsOverridableMethod|PMD|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -63,7 +63,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|CyclomaticComplexity|clase|org.freeplane.core.util.HtmlUtils|49|Complejidad ciclomática total = 131 (> umbral típico 50), máx método = 13|PMD|
+|CyclomaticComplexity|clase|[org.freeplane.core.util.HtmlUtils](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/core/util/HtmlUtils.java)|49|Complejidad ciclomática total = 131 (> umbral típico 50), máx método = 13|PMD|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -97,8 +97,8 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|TooManyMethods|clase|org.freeplane.core.util.HtmlUtils|49|Número de métodos > umbral (clase con demasiadas responsabilidades)|PMD|
-|TooManyMethods|clase|org.freeplane.core.resources.ResourceController|60|Número de métodos > umbral (clase “God Class”)|PMD|
+|TooManyMethods|clase|[org.freeplane.core.util.HtmlUtils](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/core/util/HtmlUtils.java)|49|Número de métodos > umbral (clase con demasiadas responsabilidades)|PMD|
+|TooManyMethods|clase|[org.freeplane.core.resources.ResourceController](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/core/resources/ResourceController.java)|60|Número de métodos > umbral (clase “God Class”)|PMD|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -109,9 +109,8 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|Divergent Change|clase|[org.freeplane.view.swing.map.MapView](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/view/swing/map/MapView.java)|          |LOC=2606 , NM=238 , RFC=398 → clase muy grande con múltiples responsabilidades de visualización, interacción y gestión del mapa|SourceMeter + revisión manual|
+|Divergent Change|clase|[org.freeplane.view.swing.map.NodeView](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/view/swing/map/NodeView.java)|          |LOC=2215 , NM=170 , RFC=360 →  mezcla de responsabilidades de renderizado, estado y comportamiento de nodos|SourceMeter + revisión manual|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
