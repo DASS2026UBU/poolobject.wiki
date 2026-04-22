@@ -10,14 +10,11 @@ C5: Conjunto de métricas e intervalos utilizados para su identificación si exi
 C6: Otras consultas aplicadas para la detección.
 
 ### Paquetes con defectos
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|       C1      |    C2   |               C3             |  C4   |            C5         |                   C6               |
+|---------------|---------|------------------------------|-------|-----------------------|------------------------------------|
+| Large Package | Paquete | org.freeplane.view.swing.map | 1-614 | TNCL=284, TLOC=30.682 | SourceMeter: Valores de TNCL y TLOC desproporcionadamente altos frente a la media. |
+| High Coupling | Paquete | org.freeplane.core           | 1-256 | TPDA=358, TPUA=1.855  | SourceMeter: Valores de dependencias entrantes/salientes extremos. |
+| Large Package | Paquete | org.freeplane.core.ui        | 1-256 | TNCL=250, TLOC=18.893 | SourceMeter: Falta de modularización evidenciada por el tamaño (TLOC). |
                          
 ### Clases con defectos
 
@@ -102,16 +99,3 @@ C6: Otras consultas aplicadas para la detección.
 |--------------------------|-------|-----------------------------------|-------|------------------------------|-------------|
 | Incomplete Library Class | Clase | org.freeplane.core.util.HtmlUtils | 1-614 | NOA (0), NM (38), LCOM5 (11) | SourceMeter + Revisión Manual |
 | Incomplete Library Class | Clase | org.freeplane.core.util.FileUtils | 1-256 | NOA (0), NM (21), LCOM5 (11) | SourceMeter + Revisión Manual |
-
-
-
-### Métodos con defectos
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
