@@ -89,8 +89,8 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|Divergent Change|clase|[org.freeplane.view.swing.map.MapView](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/view/swing/map/MapView.java)|          |LOC=2606 , NM=238 , RFC=398 → clase muy grande con múltiples responsabilidades de visualización, interacción y gestión del mapa|SourceMeter + Revisión Manual|
-|Divergent Change|clase|[org.freeplane.view.swing.map.NodeView](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/view/swing/map/NodeView.java)|          |LOC=2215 , NM=170 , RFC=360 →  mezcla de responsabilidades de renderizado, estado y comportamiento de nodos|SourceMeter + Revisión Manual|
+|Divergent Change|clase|[org.freeplane.view.swing.map.MapView](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/view/swing/map/MapView.java)| 1-2606 |LOC=2606 , NM=238 , RFC=398 → clase muy grande con múltiples responsabilidades de visualización, interacción y gestión del mapa|SourceMeter + Revisión Manual|
+|Divergent Change|clase|[org.freeplane.view.swing.map.NodeView](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/view/swing/map/NodeView.java)| 1-2215 |LOC=2215 , NM=170 , RFC=360 →  mezcla de responsabilidades de renderizado, estado y comportamiento de nodos|SourceMeter + Revisión Manual|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
