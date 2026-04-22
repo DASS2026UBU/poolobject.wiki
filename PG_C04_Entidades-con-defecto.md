@@ -48,14 +48,13 @@ C6: Otras consultas aplicadas para la detección.
 
 *Defectos dentro de clases -  Duplicación*
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|        C1       |        C2        |                                                C3                                               |      C4      |          C5         |                       C6                        |
+|-----------------|------------------|-------------------------------------------------------------------------------------------------|--------------|---------------------|-------------------------------------------------|
+| Duplicated Code |       Clase      |  **org.freeplane.core.io.xml.StdXMLBuilder** y **org.freeplane.n3.nanoxml.StdXMLBuilder** | ~175-220 | LC > 400, VG(Alto)  | Plugin PMD (CPD). Múltiples bloques de más de 100 tokens idénticos entre dos paquetes. |
+| Duplicated Code |       Clase      |  **org.freeplane.core.io.xml.XMLWriter** y **org.freeplane.n3.nanoxml.XMLWriter** | ~141-170 | LC > 150, VG(Alto)  | Plugin PMD (CPD). Detección de Copy-Paste masivo en la escritura de etiquetas XML. |
+| Duplicated Code |   Clase/Método   |  **org.freeplane.core.ui.components.JAutoCheckBoxMenuItem** y **org.freeplane.core.ui.components.JAutoRadioButtonMenuItem**  | ~41-70 | LC > 25 | Plugin PMD (CPD). Detección de constructores y lógica de UI duplicados en lugar de usar herencia común. |
+| Duplicated Code |      Método      |  **org.freeplane.features.bookmarks.mindmapmode.ui.BookmarkDropTargetListener** y **org.freeplane.features.bookmarks.mindmapmode.ui.DropExecutor** | ~299-325 | LC > 50, VG(>5)  | Plugin PMD (CPD). Duplicación exacta de la lógica matemática de Drop y posicionamiento del ratón. |
+| Duplicated Code |       Clase      |  **org.freeplane.features.styles.mindmapmode.styleeditorpanel.DetailContentTypeControlGroup** y **org.freeplane.features.styles.mindmapmode.styleeditorpanel.NoteContentTypeControlGroup**  | ~50-80 | LC > 30 | Plugin PMD (CPD). Copy-Paste de configuración de paneles de opciones sin abstraer el diseño. |
 
 
 
