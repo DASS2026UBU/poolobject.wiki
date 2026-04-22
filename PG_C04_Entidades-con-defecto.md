@@ -117,14 +117,10 @@ C6: Otras consultas aplicadas para la detección.
 
 *Defectos entre clases- Biblioteca de clases*
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|             C1           |   C2  |                  C3               |  C4   |               C5             |     C6      |
+|--------------------------|-------|-----------------------------------|-------|------------------------------|-------------|
+| Incomplete Library Class | Clase | org.freeplane.core.util.HtmlUtils | 1-614 | NOA (0), NM (38), LCOM5 (11) | SourceMeter |
+| Incomplete Library Class | Clase | org.freeplane.core.util.FileUtils | 1-256 | NOA (0), NM (21), LCOM5 (11) | SourceMeter |
 
 
 
